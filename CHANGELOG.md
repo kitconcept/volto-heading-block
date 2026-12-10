@@ -8,6 +8,12 @@
 
 <!-- towncrier release notes start -->
 
+## 2.6.1 (2026-12-10)
+
+### Bugfix
+
+- Fix Table of Contents links to Heading blocks @iRohitSingh 
+
 ## 2.6.0 (2026-11-06)
 
 ### Feature
